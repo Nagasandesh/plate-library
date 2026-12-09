@@ -1,0 +1,27 @@
+{
+  "name": "background-plates",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Visual and machine-readable reference library of looping motion-graphics background plates.",
+  "scripts": {
+    "generate": "tsx scripts/generate-catalog.ts",
+    "predev": "tsx scripts/generate-catalog.ts",
+    "dev": "vite",
+    "prebuild": "tsx scripts/generate-catalog.ts",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "tsx scripts/generate-catalog.ts && tsx scripts/verify.ts"
+  },
+  "exports": {
+    "./render": "./src/render/index.ts"
+  },
+  "devDependencies": {
+    "@fontsource/fraunces": "^5.3.1",
+    "@fontsource/outfit": "^5.3.1",
+    "@types/node": "^25.9.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

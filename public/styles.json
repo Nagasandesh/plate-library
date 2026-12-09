@@ -1,0 +1,2954 @@
+{
+  "schemaVersion": "1.0.0",
+  "catalogVersion": "1.0.0",
+  "title": "Background plate library",
+  "updated": "2026-12-09",
+  "loopDurationSec": 4,
+  "documentation": "Background plate catalog for talking-head and short-form video. Read styles[] and pick a style by id. Reproduce it from palette, motion, and howToBuild. loopDurationSec is 4 for every plate. Previews on the site are procedural canvas loops, not video files. aspectRatios lists the frames the composition is designed for. A preview can still be forced into the other frame. presenter.style \"rim\" is a dark suit with teal and gold edge light. \"ink\" is a flat silhouette for light plates. presenter.position16x9 is where the seated stand-in sits in 16:9. In 9:16 the stand-in is centered in the lower half. Optional code: import { renderPlate, drawPresenter } from the package export \"./render\" (source: src/render/index.ts). renderPlate(id, { ctx, w, h, t, aspect }) draws one frame. t is seconds. Then call drawPresenter if you want the stand-in. Do not treat Ramayana plates as depictions of a deity or as frames from a serial. They are original geometric motifs. Do not copy trademarks: no watch logos, no album covers, no network bugs, no studio characters.",
+  "categories": [
+    {
+      "id": "classic",
+      "label": "Classic / corporate clean"
+    },
+    {
+      "id": "alpha",
+      "label": "Alpha-male / dark luxury"
+    },
+    {
+      "id": "billionaire",
+      "label": "Billionaire mindset"
+    },
+    {
+      "id": "genz",
+      "label": "Gen-Z"
+    },
+    {
+      "id": "romcom",
+      "label": "Romcom art"
+    },
+    {
+      "id": "ghibli",
+      "label": "Ghibli-inspired"
+    },
+    {
+      "id": "pixel",
+      "label": "Pixel art"
+    },
+    {
+      "id": "anime",
+      "label": "Japanese anime"
+    },
+    {
+      "id": "ramayana",
+      "label": "Ramayana / mythology anime"
+    },
+    {
+      "id": "jitter",
+      "label": "Jitter-style"
+    },
+    {
+      "id": "ae",
+      "label": "After Effects templates"
+    },
+    {
+      "id": "pinterest",
+      "label": "Pinterest aesthetics"
+    },
+    {
+      "id": "broadcast",
+      "label": "Broadcast & explainers"
+    }
+  ],
+  "styles": [
+    {
+      "id": "aurora-gradient",
+      "name": "Aurora Gradient Loop",
+      "category": "classic",
+      "categoryLabel": "Classic / corporate clean",
+      "bestSuitedFor": "finance and tech explainers, 16:9 and 9:16, section opens",
+      "mood": [
+        "calm",
+        "premium",
+        "trustworthy",
+        "nocturnal"
+      ],
+      "palette": [
+        "#061224",
+        "#07182c",
+        "#2ee6d6",
+        "#3dff9a",
+        "#3d7dff",
+        "#f5d27a"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "horizontal curtains with a vertical shimmer",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: four Fractal Noise bands, Turbulent Displace, screen blend, teal and a thin gold ribbon; loop evolution. Premiere / DaVinci: navy grade plus a soft light leak on screen. CapCut: overlays, light leaks, low opacity. Stock: \"aurora curtain seamless dark teal\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Slow teal, mint, and gold aurora curtains on navy."
+    },
+    {
+      "id": "blueprint-grid",
+      "name": "Parallax Blueprint Grid",
+      "category": "classic",
+      "categoryLabel": "Classic / corporate clean",
+      "bestSuitedFor": "product explainers and architecture talk, 16:9, B-roll under a host",
+      "mood": [
+        "technical",
+        "precise",
+        "cool",
+        "structured"
+      ],
+      "palette": [
+        "#071525",
+        "#123044",
+        "#7fe7ff",
+        "#d6f6ff"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "grid drifts up-right, floor lines move toward camera",
+        "easing": "linear",
+        "loop": "seamless 4s, integer cell scroll"
+      },
+      "aspectRatios": [
+        "16:9"
+      ],
+      "howToBuild": "AE: 3D grid or a perspective floor from a stroked shape, plus a flat grid precomp with a position loop. DaVinci: Fusion grid and a teal grade. CapCut: grid overlay, opacity 30. Stock: \"blueprint grid parallax cyan\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Cyan engineering grid with a perspective floor and drifting registration marks."
+    },
+    {
+      "id": "glassmorphism",
+      "name": "Glassmorphism Drift",
+      "category": "classic",
+      "categoryLabel": "Classic / corporate clean",
+      "bestSuitedFor": "SaaS, fintech, and app demos, both frames, under UI talk",
+      "mood": [
+        "modern",
+        "airy",
+        "product",
+        "soft"
+      ],
+      "palette": [
+        "#07111f",
+        "#14b8a6",
+        "#f5b942",
+        "#3d7dff",
+        "#ffffff"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "orbs orbit, cards hover in place",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: shape orbs with fast blur behind frosted rounded rects (CC Glass or a blur precomp plus white stroke). Figma/AE hybrid is the usual template path. CapCut: blur the background layer and add translucent stickers. Stock: \"glassmorphism gradient orbs\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Frosted stat cards drifting over soft teal and gold orbs."
+    },
+    {
+      "id": "bokeh-particles",
+      "name": "Floating Bokeh Particles",
+      "category": "classic",
+      "categoryLabel": "Classic / corporate clean",
+      "bestSuitedFor": "interviews and soft sales videos, both frames, whole piece",
+      "mood": [
+        "soft",
+        "expensive",
+        "gentle",
+        "night"
+      ],
+      "palette": [
+        "#071222",
+        "#f5b942",
+        "#9ff3ea",
+        "#ffffff"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "upward with a sideways sway",
+        "easing": "sine",
+        "loop": "seamless 4s, two rises per loop"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: Particle World or a few duplicated circles with fast blur, rising and looping with an offset. Premiere: bokeh stock on screen at 40%. CapCut: particles, light, low density. Stock: \"gold teal bokeh rising seamless\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Large out-of-focus gold and teal orbs rising through navy."
+    },
+    {
+      "id": "corporate-navy-sweep",
+      "name": "Navy Light Sweep",
+      "category": "classic",
+      "categoryLabel": "Classic / corporate clean",
+      "bestSuitedFor": "corporate keynotes and LinkedIn long-form, 16:9, lower-third beds",
+      "mood": [
+        "formal",
+        "clean",
+        "confident",
+        "restrained"
+      ],
+      "palette": [
+        "#0c1830",
+        "#16325c",
+        "#e8eef8",
+        "#d4b483"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "one diagonal sheen left to right, offscreen at the cut",
+        "easing": "smoothstep",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a wide blurred white shape parented to a linear position expression across 4s, screen blend at 30%, plus a static navy ramp. Premiere: a lumetri navy and an adjustment-layer wipe. CapCut: light streak overlay. Stock: \"navy corporate light sweep seamless\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Deep navy field with a single restrained diagonal highlight."
+    },
+    {
+      "id": "clean-daylight-studio",
+      "name": "Daylight Studio Wash",
+      "category": "classic",
+      "categoryLabel": "Classic / corporate clean",
+      "bestSuitedFor": "education, health, and friendly brand films, both frames",
+      "mood": [
+        "bright",
+        "honest",
+        "calm",
+        "daylight"
+      ],
+      "palette": [
+        "#f4f7fb",
+        "#d5e4f2",
+        "#f7e2c2",
+        "#8fb8d8"
+      ],
+      "motion": {
+        "speed": "very slow",
+        "direction": "window light breathes, dust drifts up",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a warm radial gradient inside a soft window mask, plus particular dust. Shoot a real white cove if you can; this plate fakes it. DaVinci: halation and a cool-warm split. Stock: \"bright studio window dust seamless\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "Bright cove studio with a breathing window and slow dust."
+    },
+    {
+      "id": "geometric-confidence",
+      "name": "Geometric Confidence",
+      "category": "classic",
+      "categoryLabel": "Classic / corporate clean",
+      "bestSuitedFor": "consulting and strategy videos, both frames, chapter cards behind the host",
+      "mood": [
+        "sharp",
+        "editorial",
+        "modern",
+        "calm"
+      ],
+      "palette": [
+        "#101820",
+        "#1d4e89",
+        "#f2f5f8",
+        "#e0b15a"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "concentric rings rotate one turn, ticks drift",
+        "easing": "linear rotation, sine scale",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: two stroked ellipses, trim paths or a slow rotation, a dashed circle, and a gold tick. Keep stroke widths even. Premiere: legacy title or an Essential Graphics loop. Stock: \"minimal geometric rings navy gold\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Slow gold and white rings on ink navy, like a strategy deck come alive."
+    },
+    {
+      "id": "alpha-black-gold-smoke",
+      "name": "Black and Gold Smoke",
+      "category": "alpha",
+      "categoryLabel": "Alpha-male / dark luxury",
+      "bestSuitedFor": "motivation shorts, 9:16 hook, and dark luxury long-form opens",
+      "mood": [
+        "dark",
+        "luxury",
+        "intense",
+        "masculine"
+      ],
+      "palette": [
+        "#070605",
+        "#1a140c",
+        "#c6a15b",
+        "#f2e6c9",
+        "#6e675e"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "smoke rises, gold sheen crosses once",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: Fractal Noise, turbulent displace, colorama limited to black and gold, screen over a black solid; a thin gold shape as the sheen. CapCut: smoke effects plus a gold dust overlay, blend screen. Stock: \"black gold smoke rising seamless\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Black field, rising gold-grey smoke, and a single gold sheen."
+    },
+    {
+      "id": "gym-iron-ember",
+      "name": "Iron Ember Gym",
+      "category": "alpha",
+      "categoryLabel": "Alpha-male / dark luxury",
+      "bestSuitedFor": "fitness motivation, 9:16, hook and training montages",
+      "mood": [
+        "hot",
+        "aggressive",
+        "driven",
+        "nocturnal"
+      ],
+      "palette": [
+        "#100c0c",
+        "#2a2424",
+        "#ff4d2e",
+        "#ffb087",
+        "#8a8d92"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "embers rise, a barbell glints",
+        "easing": "sine",
+        "loop": "seamless 4s, two ember laps"
+      },
+      "aspectRatios": [
+        "9:16"
+      ],
+      "howToBuild": "AE: CC Particle Systems II, ember colors, plus a simple barbell shape with a moving specular. DaVinci: a red practical and film grain. Stock: \"gym ember particles dark\" and a barbell silhouette.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Dark gym haze, a barbell silhouette, and rising orange embers."
+    },
+    {
+      "id": "chess-luxury",
+      "name": "Luxury Chess",
+      "category": "alpha",
+      "categoryLabel": "Alpha-male / dark luxury",
+      "bestSuitedFor": "strategy and mindset long-form, 16:9, under a seated host",
+      "mood": [
+        "calculated",
+        "quiet",
+        "luxury",
+        "serious"
+      ],
+      "palette": [
+        "#0c0c0c",
+        "#e8e4dc",
+        "#b08968",
+        "#5c5346"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "one piece slides out and back",
+        "easing": "cosine ease",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9"
+      ],
+      "howToBuild": "AE: a checker precomp in slight perspective, two piece shapes, position eased with a cosine loop so it returns. Shoot a real board and posterize if you want texture. Stock: \"luxury chessboard overhead dark\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Ivory and black chessboard with one piece sliding and returning."
+    },
+    {
+      "id": "lion-gold-mane",
+      "name": "Gold Mane",
+      "category": "alpha",
+      "categoryLabel": "Alpha-male / dark luxury",
+      "bestSuitedFor": "status and mindset shorts, both frames, symbol beds behind a host",
+      "mood": [
+        "regal",
+        "warm",
+        "powerful",
+        "symbolic"
+      ],
+      "palette": [
+        "#140a04",
+        "#6b2e12",
+        "#e8a317",
+        "#ffd978"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "mane hairs sway in place",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a radial stroke burst from a null, each hair wiggled with a turbulence expression, gold gradient. Do not drop a licensed lion photo behind type. Stock: \"gold sunburst dark\" if you need a faster version.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A dark sun of gold mane-strokes swaying, with no animal likeness."
+    },
+    {
+      "id": "carbon-night-drive",
+      "name": "Carbon Night Drive",
+      "category": "alpha",
+      "categoryLabel": "Alpha-male / dark luxury",
+      "bestSuitedFor": "cars, ambition, and night-drive essays, 16:9",
+      "mood": [
+        "fast",
+        "nocturnal",
+        "sleek",
+        "dangerous"
+      ],
+      "palette": [
+        "#07090e",
+        "#1c2430",
+        "#c5ced6",
+        "#e10600"
+      ],
+      "motion": {
+        "speed": "fast",
+        "direction": "lane dashes rush toward camera, skyline streaks sideways",
+        "easing": "linear",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9"
+      ],
+      "howToBuild": "AE: a trapezoid road, dashed stroke with an offset loop, horizontal light streaks at the horizon, a faint carbon twill (two hatched layers). Stock: \"night drive POV lights seamless\" if you want photographic streak plates.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A night road rushing forward, red accent, carbon-dark sky."
+    },
+    {
+      "id": "whiskey-lounge-smoke",
+      "name": "Whiskey Lounge",
+      "category": "alpha",
+      "categoryLabel": "Alpha-male / dark luxury",
+      "bestSuitedFor": "late-night monologues and luxury lifestyle, both frames",
+      "mood": [
+        "warm",
+        "hushed",
+        "adult",
+        "smoky"
+      ],
+      "palette": [
+        "#1a0e08",
+        "#3d2314",
+        "#c47a2c",
+        "#f0c48a"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "smoke rises off a glass, liquid line breathes",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a tumbler shape, a wavy liquid matte, fractal smoke above, warm vignette. Practical alternative: shoot a glass and loop a 4s morph. Stock: \"whiskey glass smoke dark amber\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Amber lounge light, a tumbler, and slow smoke."
+    },
+    {
+      "id": "dark-marble-gold-vein",
+      "name": "Dark Marble Vein",
+      "category": "alpha",
+      "categoryLabel": "Alpha-male / dark luxury",
+      "bestSuitedFor": "luxury product talk and credit-card ads, both frames",
+      "mood": [
+        "polished",
+        "heavy",
+        "quiet",
+        "luxury"
+      ],
+      "palette": [
+        "#0e0e10",
+        "#2a241c",
+        "#d4c4a8",
+        "#c6a15b"
+      ],
+      "motion": {
+        "speed": "very slow",
+        "direction": "veins drift, a specular ellipse crosses",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: Fractal Noise set to veins, colorama to black and gold, a soft oval highlight moving across. Premiere: a marble still plus a moving mask. Stock: \"black marble gold vein seamless\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Near-black marble with slow gold veins and a moving polish highlight."
+    },
+    {
+      "id": "boxing-ring-spotlight",
+      "name": "Ring Spotlight",
+      "category": "alpha",
+      "categoryLabel": "Alpha-male / dark luxury",
+      "bestSuitedFor": "challenge videos and fight-week shorts, 9:16, host centered",
+      "mood": [
+        "confrontational",
+        "theatrical",
+        "sweaty",
+        "focused"
+      ],
+      "palette": [
+        "#12080a",
+        "#3a1014",
+        "#f2f2f2",
+        "#c8102e"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "overhead spot breathes, dust floats",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "9:16"
+      ],
+      "howToBuild": "AE: three horizontal ropes, a radial spotlight with a scale expression, fine dust. A practical ring photo, darkened, also works. Stock: \"boxing ring spotlight dark ropes\".",
+      "presenter": {
+        "position16x9": "center",
+        "style": "rim"
+      },
+      "summary": "Dark ring, three ropes, and a breathing overhead spot."
+    },
+    {
+      "id": "night-skyline-penthouse",
+      "name": "Night Penthouse Skyline",
+      "category": "billionaire",
+      "categoryLabel": "Billionaire mindset",
+      "bestSuitedFor": "wealth mindset and city essays, both frames, opens",
+      "mood": [
+        "aspirational",
+        "nocturnal",
+        "wide",
+        "quiet"
+      ],
+      "palette": [
+        "#070b16",
+        "#1c3a6e",
+        "#f6c453",
+        "#f2f4f8"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "window lights twinkle, sky drifts",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a skyline of rectangles, a few windows toggled with a wiggle hold, a moon, a reflection band. Photographic plate: a locked-off skyline, looped with a 4s twinkle overlay. Stock: \"city skyline night twinkle seamless\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A penthouse view of a night skyline with twinkling windows."
+    },
+    {
+      "id": "private-jet-window",
+      "name": "Private Jet Window",
+      "category": "billionaire",
+      "categoryLabel": "Billionaire mindset",
+      "bestSuitedFor": "travel flex and business vlogs, 16:9, beside the host",
+      "mood": [
+        "exclusive",
+        "calm",
+        "altitude",
+        "cream"
+      ],
+      "palette": [
+        "#0b1220",
+        "#c9a227",
+        "#e8eef6",
+        "#9bb7d4"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "clouds scroll across the oval window",
+        "easing": "linear",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9"
+      ],
+      "howToBuild": "AE: an oval mask, a cloud precomp moving one loop width, a gold ring stroke, cabin falloff on the sides. Stock: \"airplane window clouds\" inside an oval mask you draw.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A gold-rimmed jet window with clouds sliding past."
+    },
+    {
+      "id": "marble-gold-dust",
+      "name": "Marble and Gold Dust",
+      "category": "billionaire",
+      "categoryLabel": "Billionaire mindset",
+      "bestSuitedFor": "luxury explainers and beauty-of-wealth B-roll, both frames",
+      "mood": [
+        "bright",
+        "opulent",
+        "fine",
+        "still"
+      ],
+      "palette": [
+        "#f7f4ef",
+        "#e4d5c3",
+        "#c6a46a",
+        "#8c7348"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "gold dust rises",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a light marble still (or fractal veins on ivory) plus a gold particle rise on add. CapCut: particle stickers, gold, very low. Stock: \"white marble\" and \"gold dust particles\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "Ivory marble with a slow rise of gold dust."
+    },
+    {
+      "id": "luxury-stock-ticker",
+      "name": "Luxury Ticker",
+      "category": "billionaire",
+      "categoryLabel": "Billionaire mindset",
+      "bestSuitedFor": "markets and money long-form, 16:9, lower third",
+      "mood": [
+        "wealthy",
+        "alert",
+        "nocturnal",
+        "precise"
+      ],
+      "palette": [
+        "#07080c",
+        "#f3e6c4",
+        "#d4b483",
+        "#9ad7b4"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "one headline band scrolls left",
+        "easing": "linear",
+        "loop": "seamless 4s, one copy per loop"
+      },
+      "aspectRatios": [
+        "16:9"
+      ],
+      "howToBuild": "AE or Premiere: a text line duplicated, position looped by its own width, gold type on black, hairline rules. Keep the numbers generic, not a live feed, unless you wire data. Stock is unnecessary.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A thin gold market crawl on black, more jewelry than Bloomberg."
+    },
+    {
+      "id": "rolex-macro-glint",
+      "name": "Watch Crystal Glint",
+      "category": "billionaire",
+      "categoryLabel": "Billionaire mindset",
+      "bestSuitedFor": "status hooks and object inserts, both frames, macro cutaways",
+      "mood": [
+        "precise",
+        "cold",
+        "luxury",
+        "macro"
+      ],
+      "palette": [
+        "#0a0a0a",
+        "#d9dde2",
+        "#c9a227",
+        "#f7f7f5"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "a crystal glint sweeps once and fades out at both ends",
+        "easing": "sine envelope",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: concentric circles, tick marks, a soft wedge highlight with opacity 0 at the first and last frame. Do not draw a brand logo or coronet. Practical: macro a generic watch and animate a reflection in post. Stock: \"watch macro glint no logo\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A generic luxury-watch dial, ticks and a single crystal glint. No brand marks."
+    },
+    {
+      "id": "champagne-rise",
+      "name": "Champagne Rise",
+      "category": "billionaire",
+      "categoryLabel": "Billionaire mindset",
+      "bestSuitedFor": "wins, launches, and celebration buttons, both frames",
+      "mood": [
+        "celebratory",
+        "effervescent",
+        "warm",
+        "light"
+      ],
+      "palette": [
+        "#1c120c",
+        "#f3e5c0",
+        "#e7c27a",
+        "#fff8e8"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "bubbles rise through amber",
+        "easing": "sine sway, linear rise",
+        "loop": "seamless 4s, two laps"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: CC Bubbles or small circles with a rising loop and a tiny highlight arc, over an amber ramp. Practical pours are better if you can light them. Stock: \"champagne bubbles macro dark\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Amber liquid and small bright bubbles rising."
+    },
+    {
+      "id": "y2k-chrome",
+      "name": "Y2K Chrome",
+      "category": "genz",
+      "categoryLabel": "Gen-Z",
+      "bestSuitedFor": "beauty, pop culture, and throwback hooks, both frames",
+      "mood": [
+        "playful",
+        "metallic",
+        "nostalgic",
+        "bright"
+      ],
+      "palette": [
+        "#d5dde6",
+        "#9aa8b8",
+        "#ff4fa3",
+        "#5ce1ff",
+        "#ffffff"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "orbs drift, a specular band slides",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: gradient spheres (or 3D orbs), a moving white streak, four-point stars. CapCut: Y2K stickers and chrome text are a shortcut; this plate is the background only. Stock: \"y2k chrome bubbles pink blue\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "Silver chrome orbs, pink and cyan sparks, a sliding highlight."
+    },
+    {
+      "id": "rgb-glitch",
+      "name": "RGB Glitch",
+      "category": "genz",
+      "categoryLabel": "Gen-Z",
+      "bestSuitedFor": "tech opinions and gaming, both frames, transitions and hooks",
+      "mood": [
+        "unstable",
+        "loud",
+        "digital",
+        "fast"
+      ],
+      "palette": [
+        "#0d0d0d",
+        "#ff2a6d",
+        "#05d9e8",
+        "#f5f5f0"
+      ],
+      "motion": {
+        "speed": "fast",
+        "direction": "horizontal slice offsets, 12 holds per loop",
+        "easing": "stepped",
+        "loop": "seamless 4s, the cut is another glitch"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a precomp, split into slices with a seed-based position hold (posterize time), plus red and cyan copies offset on add. CapCut: glitch effect, short bursts. Do not glitch the face if the host needs to stay readable; keep it in the plate.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Held horizontal slices and a magenta/cyan split on black."
+    },
+    {
+      "id": "sticker-collage",
+      "name": "Sticker Collage",
+      "category": "genz",
+      "categoryLabel": "Gen-Z",
+      "bestSuitedFor": "personality shorts, 9:16, intros and reaction beds",
+      "mood": [
+        "cute",
+        "busy",
+        "craft",
+        "pop"
+      ],
+      "palette": [
+        "#fff6fb",
+        "#ff4f8b",
+        "#ffe14a",
+        "#5ce1ff",
+        "#7c5cff"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "stickers bob and rotate a few degrees",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "9:16"
+      ],
+      "howToBuild": "AE or Figma: rounded cards, stars, and hearts with white borders, each on a slow wiggle. Print-and-scan is the real version. CapCut: sticker packs, keep them off the face. Stock: \"cute sticker collage pastel\".",
+      "presenter": {
+        "position16x9": "center",
+        "style": "ink"
+      },
+      "summary": "Pastel sticker pile: stars, hearts, and bordered cards that bob."
+    },
+    {
+      "id": "neon-mesh-gradient",
+      "name": "Neon Mesh",
+      "category": "genz",
+      "categoryLabel": "Gen-Z",
+      "bestSuitedFor": "music, nightlife, and creator branding, both frames",
+      "mood": [
+        "electric",
+        "soft",
+        "contemporary",
+        "loud"
+      ],
+      "palette": [
+        "#14081f",
+        "#ff2bd6",
+        "#7c5cff",
+        "#21e6ff"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "large color orbs drift",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: four huge blurred circles, screen or add, slow position loops. Figma mesh gradients exported as a loop also work. CapCut: color overlays, multiply/screen. Stock: \"neon gradient mesh abstract\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Oversized magenta, violet, and cyan orbs melting on a dark field."
+    },
+    {
+      "id": "meme-caption-frames",
+      "name": "Meme Caption Frame",
+      "category": "genz",
+      "categoryLabel": "Gen-Z",
+      "bestSuitedFor": "joke setups and commentary shorts, 9:16, host in the frame",
+      "mood": [
+        "comic",
+        "direct",
+        "punchy",
+        "plain"
+      ],
+      "palette": [
+        "#111111",
+        "#f4f4f4",
+        "#ffe14a",
+        "#ff3b30"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "the frame pulses on two beats per loop",
+        "easing": "spring-like sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "9:16"
+      ],
+      "howToBuild": "Premiere or CapCut: a white border, black caption bars top and bottom, scale keyframes that return to 100. AE: the same with an overshoot expression. Leave the bars empty so real captions can replace them.",
+      "presenter": {
+        "position16x9": "center",
+        "style": "rim"
+      },
+      "summary": "A white meme frame with black caption bars and a two-beat pulse."
+    },
+    {
+      "id": "vaporwave-sunset-grid",
+      "name": "Vaporwave Grid",
+      "category": "genz",
+      "categoryLabel": "Gen-Z",
+      "bestSuitedFor": "retrowave essays, music, and design talk, both frames",
+      "mood": [
+        "retro",
+        "dreamy",
+        "synthetic",
+        "sunset"
+      ],
+      "palette": [
+        "#2b1055",
+        "#ff71ce",
+        "#01cdfe",
+        "#ff9a3c",
+        "#1b0b3a"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "floor grid moves toward the horizon, sun is still",
+        "easing": "linear",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a perspective grid (or the CC Cylinder trick), a circle sun with sliced masks, a magenta-to-purple sky. Stock: \"vaporwave grid sunset seamless\". Keep type out of the plate.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A sliced sun over a scrolling magenta perspective grid."
+    },
+    {
+      "id": "brat-lime-blocks",
+      "name": "Lime Block Type",
+      "category": "genz",
+      "categoryLabel": "Gen-Z",
+      "bestSuitedFor": "attitude hooks and fashion cuts, 9:16, full-bleed behind short lines",
+      "mood": [
+        "flat",
+        "rude",
+        "graphic",
+        "acid"
+      ],
+      "palette": [
+        "#8ace00",
+        "#111111",
+        "#d6ff4a"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "one black bar slides and returns",
+        "easing": "cosine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "9:16"
+      ],
+      "howToBuild": "Any editor: a flat lime solid, black rectangles as type blocks, one bar animated and returned. This is the color-and-type attitude, not a copy of any album cover. Do not set the album title. CapCut: background color plus text stickers in a crude sans.",
+      "presenter": {
+        "position16x9": "center",
+        "style": "ink"
+      },
+      "summary": "Flat brat-green field and crude black type blocks, no album artwork."
+    },
+    {
+      "id": "pastel-hearts-float",
+      "name": "Pastel Hearts",
+      "category": "romcom",
+      "categoryLabel": "Romcom art",
+      "bestSuitedFor": "dating stories and soft vlogs, 9:16, hooks and confession beats",
+      "mood": [
+        "tender",
+        "sweet",
+        "light",
+        "romantic"
+      ],
+      "palette": [
+        "#f7d6e0",
+        "#e8a0bf",
+        "#f4e1d2",
+        "#c96b8a"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "hearts rise and rock",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "9:16"
+      ],
+      "howToBuild": "AE: heart shapes, slight rotation wiggle, rising loop. CapCut: heart stickers, lower the opacity so the face wins. Stock: \"pastel hearts floating pink\".",
+      "presenter": {
+        "position16x9": "center",
+        "style": "ink"
+      },
+      "summary": "Blush field with hearts of several sizes drifting upward."
+    },
+    {
+      "id": "film-grain-romance",
+      "name": "Romance Grain",
+      "category": "romcom",
+      "categoryLabel": "Romcom art",
+      "bestSuitedFor": "storytime and couple vlogs, both frames, whole video",
+      "mood": [
+        "nostalgic",
+        "warm",
+        "soft",
+        "filmic"
+      ],
+      "palette": [
+        "#e7d3c1",
+        "#8c4a3a",
+        "#f2c1b6",
+        "#2b211c"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "gate weave plus a bloom that breathes",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "DaVinci: 35mm grain, halation, a warm print LUT, slight position weave. AE: grain on an adjustment, a pink bloom in the corner. CapCut: film grain effect, low. Stock: \"16mm window light grain\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "Faded warm light, a soft bloom, and visible film grain."
+    },
+    {
+      "id": "soft-bloom-petals",
+      "name": "Soft Bloom",
+      "category": "romcom",
+      "categoryLabel": "Romcom art",
+      "bestSuitedFor": "wedding, spring, and gentle advice, both frames",
+      "mood": [
+        "floral",
+        "hazy",
+        "kind",
+        "daytime"
+      ],
+      "palette": [
+        "#fde8ef",
+        "#f7c873",
+        "#a7d7c5",
+        "#e89ab5"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "petals fall, bokeh drifts",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: petal shapes with motion blur, large blurred circles behind. A real petal shoot on a lightbox is the expensive version. Stock: \"falling petals bokeh pastel\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "Hazy garden light with falling petals and mint bokeh."
+    },
+    {
+      "id": "scrapbook-washi",
+      "name": "Scrapbook Washi",
+      "category": "romcom",
+      "categoryLabel": "Romcom art",
+      "bestSuitedFor": "journaling, study-with-me, and diary vlogs, both frames",
+      "mood": [
+        "handmade",
+        "warm",
+        "personal",
+        "craft"
+      ],
+      "palette": [
+        "#f3e6d0",
+        "#e07a5f",
+        "#81b29a",
+        "#f2cc8f",
+        "#3d405b"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "a photo card rocks, tape stays put",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE or Canva: kraft paper, translucent washi strips, a polaroid, a tape triangle. Scan real paper if you have it. CapCut: scrapbook templates, delete their titles and keep the paper.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "Kraft paper, washi strips, tape, and a gently rocking photo card."
+    },
+    {
+      "id": "polaroid-stack",
+      "name": "Polaroid Stack",
+      "category": "romcom",
+      "categoryLabel": "Romcom art",
+      "bestSuitedFor": "memory montages and list videos, both frames, chapter breaks",
+      "mood": [
+        "memory",
+        "casual",
+        "warm",
+        "stacked"
+      ],
+      "palette": [
+        "#f6f1e7",
+        "#2b2b2b",
+        "#f2a65a",
+        "#7eb8c9"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "three frames shuffle which one leads",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: three white rectangles with thick bottoms, photo-colored fills, rotation + or - 6 degrees, opacity crossfades that meet at the loop. Real polaroids on a table, cycled, are better. Stock: \"polaroid stack stop motion\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "Three polaroids trading the front of the stack."
+    },
+    {
+      "id": "ghibli-painterly-sky",
+      "name": "Painterly Sky",
+      "category": "ghibli",
+      "categoryLabel": "Ghibli-inspired",
+      "bestSuitedFor": "story-driven essays and calm vlogs, both frames, open and breathing room",
+      "mood": [
+        "wonder",
+        "gentle",
+        "painted",
+        "daytime"
+      ],
+      "palette": [
+        "#8ecae6",
+        "#f6e7c1",
+        "#fff8ee",
+        "#7da87b",
+        "#3f6b45"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "clouds drift right, hills stay",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: stacked soft ellipses as clouds, moving one loop, hill shapes with a wavy top, a warm sun disc. Paint in Procreate and nudge the clouds if you want real texture. No studio characters, creatures, or title cards. Stock: \"painted cumulus sky loop\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "A painted daytime sky, soft cumulus, and layered green hills."
+    },
+    {
+      "id": "ghibli-drifting-clouds",
+      "name": "Drifting Clouds",
+      "category": "ghibli",
+      "categoryLabel": "Ghibli-inspired",
+      "bestSuitedFor": "voiceover beds and travel softness, both frames, long holds",
+      "mood": [
+        "spacious",
+        "quiet",
+        "bright",
+        "slow"
+      ],
+      "palette": [
+        "#9fd4ee",
+        "#fffaf3",
+        "#f7e1b5",
+        "#c5dde8"
+      ],
+      "motion": {
+        "speed": "very slow",
+        "direction": "three cloud layers at different speeds",
+        "easing": "linear wrap",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: three cloud precomps, each shifting a different integer distance per loop so the wrap is invisible. Keep edges soft. This is the look of a kind sky, not a specific film frame.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "Almost all sky: big soft clouds on three parallax layers."
+    },
+    {
+      "id": "ghibli-grass-meadow",
+      "name": "Grass Meadow",
+      "category": "ghibli",
+      "categoryLabel": "Ghibli-inspired",
+      "bestSuitedFor": "reflective storytelling and nature hooks, both frames",
+      "mood": [
+        "breezy",
+        "pastoral",
+        "warm",
+        "alive"
+      ],
+      "palette": [
+        "#f3e2b0",
+        "#8fbc6a",
+        "#5f8f45",
+        "#f2f6e8",
+        "#e07a5f"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "grass blades sway, flowers stay planted",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a stroke or shape layer of blades with a turbulence or wave warp, a few flower shapes, a warm sky. A 4s loop of real grass, stabilized, is the photographic cousin. No copyrighted characters.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "A meadow of swaying blades, a few wildflowers, warm air."
+    },
+    {
+      "id": "ghibli-warm-light",
+      "name": "Warm Window Light",
+      "category": "ghibli",
+      "categoryLabel": "Ghibli-inspired",
+      "bestSuitedFor": "cozy monologues and study videos, both frames",
+      "mood": [
+        "indoor",
+        "golden",
+        "safe",
+        "dusty"
+      ],
+      "palette": [
+        "#6b4226",
+        "#ffc46b",
+        "#f6e7c4",
+        "#87b8d8"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "light shaft breathes, dust drifts inside it",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a window mask, an exterior sky, a cone of warm light (a shape at low opacity), dust only inside the cone. Shoot a real window and add the dust in post if you can.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "An interior window, a warm shaft of light, and dust in the beam."
+    },
+    {
+      "id": "ghibli-lantern-dusk",
+      "name": "Lantern Dusk",
+      "category": "ghibli",
+      "categoryLabel": "Ghibli-inspired",
+      "bestSuitedFor": "evening stories and festival B-roll, both frames",
+      "mood": [
+        "dusk",
+        "magical",
+        "quiet",
+        "warm"
+      ],
+      "palette": [
+        "#1e3354",
+        "#f4c7a1",
+        "#ffb347",
+        "#0e1a2e"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "lanterns bob, fireflies loop",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: hill silhouettes, round lantern shapes with a glow, a string as a wavy stroke, tiny blinking dots. This is a generic festival dusk, not a frame from any film.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Dusk hills, bobbing round lanterns, and a few fireflies."
+    },
+    {
+      "id": "pixel-8bit-parallax",
+      "name": "8-bit Parallax",
+      "category": "pixel",
+      "categoryLabel": "Pixel art",
+      "bestSuitedFor": "gaming explainers and nostalgic hooks, both frames",
+      "mood": [
+        "playful",
+        "retro",
+        "crisp",
+        "adventure"
+      ],
+      "palette": [
+        "#241b4a",
+        "#3a6ea5",
+        "#e8c872",
+        "#3e8c4a",
+        "#2a1d12"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "three layers scroll left at different speeds",
+        "easing": "linear",
+        "loop": "seamless 4s, integer tile wrap"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "Aseprite or AE: draw on a coarse grid, scroll each layer by an exact tile multiple so the loop meets. Turn off interpolation. CapCut will blur pixels; export large and scale with nearest-neighbor if the editor allows.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Chunky 8-bit hills, trees, and clouds scrolling in parallax."
+    },
+    {
+      "id": "pixel-16bit-sunset",
+      "name": "16-bit Sunset",
+      "category": "pixel",
+      "categoryLabel": "Pixel art",
+      "bestSuitedFor": "game essays and end screens, both frames",
+      "mood": [
+        "bittersweet",
+        "retro",
+        "warm",
+        "graphic"
+      ],
+      "palette": [
+        "#2b1055",
+        "#ff6b3d",
+        "#f9c74f",
+        "#1b1b2f"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "dither bands shimmer, clouds crawl",
+        "easing": "stepped",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "Limit the palette to a handful of colors and dither with a checker instead of a gradient. AE: nearest-neighbor scale, a pixel cloud precomp. Aseprite is the native tool.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A limited-palette sunset, dithered bands, and a pixel sun."
+    },
+    {
+      "id": "crt-scanline-terminal",
+      "name": "CRT Scanlines",
+      "category": "pixel",
+      "categoryLabel": "Pixel art",
+      "bestSuitedFor": "hacker explainers and retro tech, both frames, full piece or hook",
+      "mood": [
+        "phosphor",
+        "surveillance",
+        "retro",
+        "tight"
+      ],
+      "palette": [
+        "#031806",
+        "#39ff14",
+        "#0b3d16",
+        "#d6ffd6"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "text rows scroll up, scanlines stay, brightness flickers",
+        "easing": "linear scroll, sine flicker",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a monospace precomp scrolling by an exact line height, a 2px scanline overlay, barrel vignette, slight green glow. DaVinci has a scanline OFX path. Stock: \"crt terminal green loop\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Green phosphor terminal, rolling lines, hard scanlines, deep vignette."
+    },
+    {
+      "id": "retro-game-hud",
+      "name": "Retro Game HUD",
+      "category": "pixel",
+      "categoryLabel": "Pixel art",
+      "bestSuitedFor": "challenge videos and progress stories, both frames, corners stay clear of the face",
+      "mood": [
+        "gamey",
+        "competitive",
+        "bright",
+        "UI"
+      ],
+      "palette": [
+        "#202040",
+        "#f0d060",
+        "#ff4d6d",
+        "#7dffb3"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "an energy bar fills and empties",
+        "easing": "cosine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: pixel-font or block digits, heart icons, a bar whose width is a cosine so it returns. Keep the middle empty for the host. CapCut: game UI stickers, then lower the opacity.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A chunky game HUD: hearts, score blocks, and a breathing energy bar."
+    },
+    {
+      "id": "pixel-torch-dungeon",
+      "name": "Torch Dungeon",
+      "category": "pixel",
+      "categoryLabel": "Pixel art",
+      "bestSuitedFor": "lore videos and dark hooks, both frames",
+      "mood": [
+        "dank",
+        "adventurous",
+        "warm-spot",
+        "retro"
+      ],
+      "palette": [
+        "#1a120c",
+        "#3a2a22",
+        "#ff8c32",
+        "#ffd0a1"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "torchlight flickers in place",
+        "easing": "integer sine cycles",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a brick grid of rects, a torch sprite, a radial glow whose opacity is a sum of integer-cycle sines so the loop meets. Aseprite for the bricks if you want them handmade.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Pixel brick wall and a flickering torch pool of light."
+    },
+    {
+      "id": "anime-speed-lines",
+      "name": "Speed Lines",
+      "category": "anime",
+      "categoryLabel": "Japanese anime",
+      "bestSuitedFor": "hype hooks and reaction punches, 9:16, the hit frame",
+      "mood": [
+        "kinetic",
+        "comic",
+        "urgent",
+        "graphic"
+      ],
+      "palette": [
+        "#f7f4ef",
+        "#161616",
+        "#ff3355"
+      ],
+      "motion": {
+        "speed": "fast",
+        "direction": "lines radiate and rotate one turn",
+        "easing": "linear",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "9:16"
+      ],
+      "howToBuild": "AE: a stroke burst from a null behind the head, trim or rotate one full turn in 4s, a red accent wedge. Manga speed-line brushes in Photoshop, then a slow rotate, also work. CapCut: anime speed-line effects, masked off the face.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Radial ink speed lines bursting from behind the host, one red wedge."
+    },
+    {
+      "id": "sakura-petal-drift",
+      "name": "Sakura Drift",
+      "category": "anime",
+      "categoryLabel": "Japanese anime",
+      "bestSuitedFor": "soft stories and spring hooks, 9:16 and sentimental 16:9",
+      "mood": [
+        "tender",
+        "japanese",
+        "breezy",
+        "pale"
+      ],
+      "palette": [
+        "#c5d8f0",
+        "#fff5f7",
+        "#e89ab5",
+        "#3d4a3a"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "petals fall and spin, a branch stays",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "9:16"
+      ],
+      "howToBuild": "AE: a branch silhouette, petal ellipses with rotation and a falling loop. Shot petals against sky, if you have them, beat a drawing. Stock: \"sakura petals falling sky\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "Pale sky, a dark branch, and spinning pink petals."
+    },
+    {
+      "id": "anime-sunset-city",
+      "name": "Sunset City",
+      "category": "anime",
+      "categoryLabel": "Japanese anime",
+      "bestSuitedFor": "slice-of-life vlogs and AMVs behind a host, both frames",
+      "mood": [
+        "nostalgic",
+        "urban",
+        "warm",
+        "graphic"
+      ],
+      "palette": [
+        "#ff7a59",
+        "#ffd29d",
+        "#2c2140",
+        "#f2e2c4"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "flat clouds crawl, windows stay",
+        "easing": "linear",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: hard-edged building shapes, a flat sun, a few window squares, clouds as simple pills. Cel-shade the grade; no gradients on the buildings. This is an original skyline, not a copied background painting.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Flat anime sunset, hard building silhouettes, a plain sun."
+    },
+    {
+      "id": "manga-screentone",
+      "name": "Manga Screentone",
+      "category": "anime",
+      "categoryLabel": "Japanese anime",
+      "bestSuitedFor": "essay comics and reaction cuts, both frames",
+      "mood": [
+        "printed",
+        "graphic",
+        "ink",
+        "dry"
+      ],
+      "palette": [
+        "#f4f1ea",
+        "#1a1a1a",
+        "#e23d3d",
+        "#c8c2b6"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "a tone patch drifts, a burst holds",
+        "easing": "linear",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a dot grid (or a real screentone PNG tiled), a thick ink frame, one red impact polygon. Clip Studio paints this faster if you already work there. Keep the center open.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "Paper, halftone dots, an ink frame, and a red burst."
+    },
+    {
+      "id": "anime-impact-burst",
+      "name": "Impact Burst",
+      "category": "anime",
+      "categoryLabel": "Japanese anime",
+      "bestSuitedFor": "the punchline frame of a short, 9:16, one beat",
+      "mood": [
+        "explosive",
+        "comic",
+        "high-contrast",
+        "short"
+      ],
+      "palette": [
+        "#111111",
+        "#f5f1e6",
+        "#ffe14a",
+        "#ff2a2a"
+      ],
+      "motion": {
+        "speed": "fast",
+        "direction": "a flash peaks at the loop cut, shards rotate",
+        "easing": "cosine flash",
+        "loop": "seamless 4s, flash meets at the join"
+      },
+      "aspectRatios": [
+        "9:16"
+      ],
+      "howToBuild": "AE: spiked polygons, a white flash whose opacity is a cosine so frame 0 and the last frame match, then ease off. Use it for a few frames, not a whole video. CapCut: anime impact stickers, one hit.",
+      "presenter": {
+        "position16x9": "center",
+        "style": "rim"
+      },
+      "summary": "Black, cream, and yellow impact shards with a flash on the loop join."
+    },
+    {
+      "id": "anime-neon-rain",
+      "name": "Neon Rain Alley",
+      "category": "anime",
+      "categoryLabel": "Japanese anime",
+      "bestSuitedFor": "night essays and lo-fi talk, both frames",
+      "mood": [
+        "wet",
+        "neon",
+        "lonely",
+        "urban"
+      ],
+      "palette": [
+        "#0b1026",
+        "#ff2bd6",
+        "#21e6ff",
+        "#c9d4ee"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "rain falls, signs glow steady",
+        "easing": "linear rain, sine glow",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: building silhouettes, two glowing rounded signs (abstract marks, not readable brands), rain strokes looped, a darker reflection band. Stock: \"anime neon rain alley\" if you want a painted plate instead.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A wet night alley, pink and cyan signs, falling rain."
+    },
+    {
+      "id": "ramayana-temple-dusk",
+      "name": "Temple Dusk",
+      "category": "ramayana",
+      "categoryLabel": "Ramayana / mythology anime",
+      "bestSuitedFor": "mythology explainers and devotional opens, both frames, wide shots",
+      "mood": [
+        "sacred",
+        "dusk",
+        "saffron",
+        "still"
+      ],
+      "palette": [
+        "#1a1030",
+        "#e26a2c",
+        "#ffb347",
+        "#14080f",
+        "#f2d48a"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "diya flames flicker, the temple holds",
+        "easing": "integer sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a geometric shikhara of stacked tiers you draw yourself, a water reflection with low opacity, small flame shapes. Do not trace a TV serial frame or paint a deity. Stock: \"indian temple silhouette sunset\" only if the license is clean, then add your own lamps.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Saffron dusk, a geometric temple silhouette, water, and diyas."
+    },
+    {
+      "id": "ramayana-divine-rays",
+      "name": "Divine Rays",
+      "category": "ramayana",
+      "categoryLabel": "Ramayana / mythology anime",
+      "bestSuitedFor": "revelation beats and chapter titles, both frames, behind a centered host",
+      "mood": [
+        "holy",
+        "radiant",
+        "gold",
+        "awe"
+      ],
+      "palette": [
+        "#140a28",
+        "#ffd56a",
+        "#fff4d2",
+        "#ff7a3c"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "a 12-ray burst turns one twelfth per loop",
+        "easing": "linear",
+        "loop": "seamless by symmetry"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a 12-spoke shape rotating 30 degrees over 4s so the join is invisible, a lotus silhouette at the bottom, gold motes. No faces, no copied god art. A practical gobo of rays also works.",
+      "presenter": {
+        "position16x9": "center",
+        "style": "rim"
+      },
+      "summary": "Indigo dark, a gold ray wheel, and a lotus at the base."
+    },
+    {
+      "id": "ramayana-bow-streak",
+      "name": "Bow Streak",
+      "category": "ramayana",
+      "categoryLabel": "Ramayana / mythology anime",
+      "bestSuitedFor": "epic hooks, 9:16, the moment of action",
+      "mood": [
+        "heroic",
+        "swift",
+        "gold",
+        "focused"
+      ],
+      "palette": [
+        "#100818",
+        "#f2d48a",
+        "#ff8a3d",
+        "#7a1f2b"
+      ],
+      "motion": {
+        "speed": "fast",
+        "direction": "one arrow of light crosses and is gone at both ends",
+        "easing": "linear, fade at the edges",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "9:16"
+      ],
+      "howToBuild": "AE: a bow curve, a bright streak parented across the frame so it is offscreen on the first and last frame, a short trail. This reads as the epic, not as a character. Stock: \"arrow light streak gold\" over a dark grade.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A gold bow and a single arrow of light crossing the dark."
+    },
+    {
+      "id": "ramayana-lotus-pond",
+      "name": "Lotus Pond",
+      "category": "ramayana",
+      "categoryLabel": "Ramayana / mythology anime",
+      "bestSuitedFor": "calm devotion and story middles, both frames",
+      "mood": [
+        "serene",
+        "floral",
+        "sacred",
+        "water"
+      ],
+      "palette": [
+        "#0e2a33",
+        "#f2a3b3",
+        "#f4d35e",
+        "#d7efe8"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "ripples expand, a lotus breathes",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: concentric stroke ripples whose scale and fade return, lotus petals as ellipses around a center. A top-down shoot of a real pond is the deluxe version. No deity illustration.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A dark pond, expanding ripples, and a breathing lotus."
+    },
+    {
+      "id": "ramayana-saffron-silk",
+      "name": "Saffron Silk",
+      "category": "ramayana",
+      "categoryLabel": "Ramayana / mythology anime",
+      "bestSuitedFor": "festival opens and title beds, both frames, full bleed",
+      "mood": [
+        "ceremonial",
+        "flowing",
+        "warm",
+        "rich"
+      ],
+      "palette": [
+        "#ff9933",
+        "#6b1020",
+        "#f4d35e",
+        "#3a0a14"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "horizontal silk bands wave",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a wave warp on saffron, maroon, and gold stripes, or a displacement map looped. A real silk cloth, fanned and looped, will always look better. This is a color field, not a flag with an emblem.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "Saffron, maroon, and gold silk bands waving like cloth."
+    },
+    {
+      "id": "jitter-kinetic-shapes",
+      "name": "Kinetic Shapes",
+      "category": "jitter",
+      "categoryLabel": "Jitter-style",
+      "bestSuitedFor": "punchy explainers and social cutdowns, both frames, hooks",
+      "mood": [
+        "bouncy",
+        "graphic",
+        "confident",
+        "modern"
+      ],
+      "palette": [
+        "#0e0e10",
+        "#ff5a36",
+        "#3ddc97",
+        "#4c6fff",
+        "#f4f4f0"
+      ],
+      "motion": {
+        "speed": "fast",
+        "direction": "shapes hop on staggered beats",
+        "easing": "spring envelope",
+        "loop": "seamless 4s, hops land at the join"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "Jitter or AE: squares and circles, overshoot scale, staggered by a third of a beat, values identical on the first and last frame. Export a 4s loop from Jitter if that is your tool; match these colors.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Primary shapes hopping on a dark stage, staggered like a Jitter export."
+    },
+    {
+      "id": "jitter-springy-cards",
+      "name": "Springy Cards",
+      "category": "jitter",
+      "categoryLabel": "Jitter-style",
+      "bestSuitedFor": "list hooks and app promos, 9:16",
+      "mood": [
+        "snappy",
+        "product",
+        "light",
+        "friendly"
+      ],
+      "palette": [
+        "#eef1f6",
+        "#ffffff",
+        "#ff5a36",
+        "#1c1e24"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "cards spring in on a delay and settle back",
+        "easing": "damped spring",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "9:16"
+      ],
+      "howToBuild": "Jitter: rounded rectangles, a spring transition, stagger 0.12s. AE equivalent: a position expression with overshoot that is multiplied by a sine envelope so the loop starts and ends at rest. Keep type off the plate.",
+      "presenter": {
+        "position16x9": "center",
+        "style": "ink"
+      },
+      "summary": "White cards springing into a pale layout and settling."
+    },
+    {
+      "id": "jitter-morph-blobs",
+      "name": "Morphing Blobs",
+      "category": "jitter",
+      "categoryLabel": "Jitter-style",
+      "bestSuitedFor": "brand beds and music visualizers behind a host, both frames",
+      "mood": [
+        "organic",
+        "playful",
+        "soft",
+        "colorful"
+      ],
+      "palette": [
+        "#1a1030",
+        "#ff4d8d",
+        "#7c5cff",
+        "#3ddc97"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "blobs orbit and change radius",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "Jitter or AE: two or three blurred circles on add, radius and position driven by sines with integer periods. Cavalry or a blob modifier if you want a true metaball. Loop is free if every driver period divides 4s.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Soft additive blobs orbiting and swelling."
+    },
+    {
+      "id": "jitter-bouncy-blocks",
+      "name": "Bouncy Blocks",
+      "category": "jitter",
+      "categoryLabel": "Jitter-style",
+      "bestSuitedFor": "title builds and chapter hits, both frames, off the face",
+      "mood": [
+        "blocky",
+        "eager",
+        "graphic",
+        "tight"
+      ],
+      "palette": [
+        "#111111",
+        "#f5f1e6",
+        "#ffb800",
+        "#2f6fed"
+      ],
+      "motion": {
+        "speed": "fast",
+        "direction": "blocks bounce along a baseline",
+        "easing": "parabola bounce",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: rectangles whose vertical offset is a parabolic bounce repeated an integer number of times. Jitter does this with a bounce transition. Leave a gap where the host stands.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Chunky blocks bouncing on a shared baseline."
+    },
+    {
+      "id": "jitter-elastic-bars",
+      "name": "Elastic Bars",
+      "category": "jitter",
+      "categoryLabel": "Jitter-style",
+      "bestSuitedFor": "stats hooks and music talk, 9:16, beside captions",
+      "mood": [
+        "rhythmic",
+        "bright",
+        "UI",
+        "energetic"
+      ],
+      "palette": [
+        "#12141c",
+        "#5ce1ff",
+        "#ff4d8d",
+        "#f5f1e6"
+      ],
+      "motion": {
+        "speed": "fast",
+        "direction": "bar heights oscillate at different integer rates",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "9:16"
+      ],
+      "howToBuild": "AE or Jitter: rounded bars, each height a sine with a different integer cycle count over 4s. It reads as a visualizer without needing audio. CapCut: audio visualizer stickers are the cheap version and will not loop cleanly.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Rounded bars pumping at different rates, like a designed visualizer."
+    },
+    {
+      "id": "ae-lower-third-stage",
+      "name": "Lower-Third Stage",
+      "category": "ae",
+      "categoryLabel": "After Effects templates",
+      "bestSuitedFor": "interviews and podcasts, 16:9, the name-strap area stays clear",
+      "mood": [
+        "broadcast",
+        "clean",
+        "modern",
+        "supporting"
+      ],
+      "palette": [
+        "#0e1624",
+        "#e8eef8",
+        "#3dd6c6",
+        "#f0b429"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "the accent bar breathes, a tick travels and fades off",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9"
+      ],
+      "howToBuild": "AE: a dark grade, a left-side bar, an accent line with trim paths that is off at both ends, corner ticks. The real lower third (name) sits on top in your edit. Most marketplace \"lower third\" packs are this plus text.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A dark stage with a breathing bar where a lower third will sit."
+    },
+    {
+      "id": "light-leak-sweep",
+      "name": "Light Leak Sweep",
+      "category": "ae",
+      "categoryLabel": "After Effects templates",
+      "bestSuitedFor": "warm opens, vlogs, and flashbacks, both frames",
+      "mood": [
+        "filmic",
+        "warm",
+        "leaky",
+        "nostalgic"
+      ],
+      "palette": [
+        "#061420",
+        "#ff8a3c",
+        "#ffd27a",
+        "#f2a0a0"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "warm leaks orbit, a streak crosses",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: optical flares or soft orange solids on screen/add, anamorphic streak, a diagonal wash. Premiere: a leak stock on screen, opacity 40. DaVinci: halation plus a power window. Stock: \"anamorphic light leak orange seamless\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Warm leaks and an anamorphic streak crossing a dark teal field."
+    },
+    {
+      "id": "particle-tunnel",
+      "name": "Particle Tunnel",
+      "category": "ae",
+      "categoryLabel": "After Effects templates",
+      "bestSuitedFor": "transitions into a point and tech hooks, both frames",
+      "mood": [
+        "fast",
+        "deep",
+        "cosmic",
+        "focused"
+      ],
+      "palette": [
+        "#05060c",
+        "#d6ecff",
+        "#7ec8ff",
+        "#ffffff"
+      ],
+      "motion": {
+        "speed": "fast",
+        "direction": "points rush from center toward camera",
+        "easing": "linear in z",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: Particular or a star field with z-motion, or CC Star Burst. Trapcode is the usual marketplace look. A 3D null dolly through a point cloud is the from-scratch version. Loop by wrapping each particle z.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A star tunnel rushing outward from the center."
+    },
+    {
+      "id": "liquid-iridescent",
+      "name": "Liquid Iridescent",
+      "category": "ae",
+      "categoryLabel": "After Effects templates",
+      "bestSuitedFor": "beauty, tech product, and abstract beds, both frames",
+      "mood": [
+        "fluid",
+        "slick",
+        "iridescent",
+        "modern"
+      ],
+      "palette": [
+        "#071016",
+        "#5ce1ff",
+        "#ff4fa3",
+        "#b388ff",
+        "#e8fff8"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "blobs drift, a surface line waves",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: blurred circles on add, a wavy matte as the liquid surface. Cavalry or a fluid sim if you want it physical. Marketplace \"liquid motion\" packs are this plus more caustics. Stock: \"iridescent liquid abstract loop\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Oily iridescent blobs and a slow liquid surface."
+    },
+    {
+      "id": "perspective-3d-grid",
+      "name": "Perspective Grid",
+      "category": "ae",
+      "categoryLabel": "After Effects templates",
+      "bestSuitedFor": "synth, tech, and title flyovers, 16:9",
+      "mood": [
+        "spatial",
+        "digital",
+        "endless",
+        "cool"
+      ],
+      "palette": [
+        "#07060f",
+        "#ff2bd6",
+        "#21e6ff"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "floor lines move toward the vanishing point",
+        "easing": "linear",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9"
+      ],
+      "howToBuild": "AE: a 3D grid or the classic stroked-floor rig, horizon glow, no extra set dressing. This is the template everyone has sold since the 2010s. Loop the line offset by one gap.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A magenta and cyan floor grid running to a vanishing point."
+    },
+    {
+      "id": "lens-flare-parade",
+      "name": "Lens Flare Parade",
+      "category": "ae",
+      "categoryLabel": "After Effects templates",
+      "bestSuitedFor": "hopeful opens and \"big idea\" beats, both frames, short holds",
+      "mood": [
+        "bright",
+        "cinematic",
+        "hopeful",
+        "glinting"
+      ],
+      "palette": [
+        "#0c1220",
+        "#fff6e0",
+        "#ffb35c",
+        "#7eb6ff"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "a source orbits, ghosts follow through center",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: Optical Flares or a chain of circles and hexes along the line from a moving source through frame center. Keep it off the eyes. Video Copilot-style packs are the reference; build a humble version from shapes if you do not own one.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A warm source and a string of hexagonal flare ghosts."
+    },
+    {
+      "id": "beige-neutral-minimal",
+      "name": "Beige Minimal",
+      "category": "pinterest",
+      "categoryLabel": "Pinterest aesthetics",
+      "bestSuitedFor": "lifestyle, wellness, and quiet branding, both frames",
+      "mood": [
+        "quiet",
+        "neutral",
+        "editorial",
+        "empty"
+      ],
+      "palette": [
+        "#e7e1d6",
+        "#cfc6b8",
+        "#8a8175",
+        "#f7f4ef"
+      ],
+      "motion": {
+        "speed": "very slow",
+        "direction": "one ring rotates a full turn",
+        "easing": "linear",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "Any editor: a beige solid, one thin circle, one small square, lots of empty space. The restraint is the design. Do not fill it. A paper texture at 8% is optional.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "Almost empty beige, one thin ring, one small square."
+    },
+    {
+      "id": "dark-academia-library",
+      "name": "Dark Academia",
+      "category": "pinterest",
+      "categoryLabel": "Pinterest aesthetics",
+      "bestSuitedFor": "reading, study, and essay channels, 16:9",
+      "mood": [
+        "bookish",
+        "candlelit",
+        "serious",
+        "brown"
+      ],
+      "palette": [
+        "#1c1410",
+        "#8c6a43",
+        "#e7c8a0",
+        "#3d6b4f"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "a candle flickers, dust drifts",
+        "easing": "integer sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9"
+      ],
+      "howToBuild": "AE: book spines as thin rects, a candle flame, a green lamp glow, heavy vignette. A locked-off photo of a shelf plus a flicker overlay is the real plate. Stock: \"dark academia library candle\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A dark shelf, a green lamp pool, and a flickering candle."
+    },
+    {
+      "id": "cottagecore-linen",
+      "name": "Cottagecore",
+      "category": "pinterest",
+      "categoryLabel": "Pinterest aesthetics",
+      "bestSuitedFor": "baking, garden, and soft-life vlogs, both frames",
+      "mood": [
+        "pastoral",
+        "handmade",
+        "sunny",
+        "kind"
+      ],
+      "palette": [
+        "#e7f0d8",
+        "#f4e1c1",
+        "#e07a5f",
+        "#7ea16b",
+        "#f7f3ea"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "a bee loops a figure, flowers stay",
+        "easing": "lissajous",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a pale gingham (low opacity), simple flowers, a small bee on a two-sine path whose periods divide the loop. Real linen and a window is the honest version. Stock: \"cottage garden linen flatlay\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "Linen, a hint of gingham, wildflowers, and a looping bee."
+    },
+    {
+      "id": "moodboard-grid",
+      "name": "Moodboard Grid",
+      "category": "pinterest",
+      "categoryLabel": "Pinterest aesthetics",
+      "bestSuitedFor": "style videos and \"get ready\" essays, both frames",
+      "mood": [
+        "curated",
+        "tactile",
+        "referential",
+        "warm"
+      ],
+      "palette": [
+        "#efe6da",
+        "#d97b66",
+        "#87a8a0",
+        "#e6c56e",
+        "#2c2a29"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "one cell pans inside its frame",
+        "easing": "linear",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "Figma or AE: a 3 by 2 grid of color fields standing in for photos, tape corners, one cell slowly panning and wrapping. Drop the creator's real stills into the frames in the edit. Do not ship other people's photos inside the plate.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "A taped grid of color fields, one of them slowly panning."
+    },
+    {
+      "id": "cozy-rain-window",
+      "name": "Rain Window",
+      "category": "pinterest",
+      "categoryLabel": "Pinterest aesthetics",
+      "bestSuitedFor": "study-with-me, journaling, and night talks, both frames",
+      "mood": [
+        "cozy",
+        "rainy",
+        "indoor",
+        "blue"
+      ],
+      "palette": [
+        "#8ea0b0",
+        "#d9e2ea",
+        "#f2c48a",
+        "#6b5344"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "rain falls, drops grow and vanish, interior bokeh holds",
+        "easing": "linear",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: streaks, a few growing droplet circles, a window muntin, warm bokeh on the inside of the glass. A real window in the rain, 4s, stabilized, is unbeatable. Stock: \"rain on window night cozy\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A rainy window, sliding drops, and warm interior bokeh."
+    },
+    {
+      "id": "quiet-luxury-linen",
+      "name": "Quiet Luxury Linen",
+      "category": "pinterest",
+      "categoryLabel": "Pinterest aesthetics",
+      "bestSuitedFor": "old-money lifestyle and slow fashion, both frames",
+      "mood": [
+        "restrained",
+        "expensive",
+        "soft",
+        "neutral"
+      ],
+      "palette": [
+        "#e6e0d6",
+        "#cfc4b2",
+        "#8a8f72",
+        "#b08968"
+      ],
+      "motion": {
+        "speed": "very slow",
+        "direction": "a soft shadow crosses, the weave stays",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a warm grey solid, hairline weave, an olive sprig you draw, a thin inset frame, a very slow soft shadow. The point is how little happens. Stock: \"linen fabric closeup\" with a locked camera.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "Greige linen, an olive sprig, a thin frame, almost no motion."
+    },
+    {
+      "id": "podcast-studio-blur",
+      "name": "Podcast Studio Blur",
+      "category": "broadcast",
+      "categoryLabel": "Broadcast & explainers",
+      "bestSuitedFor": "podcast video and interviews, 16:9, host on the right",
+      "mood": [
+        "intimate",
+        "studio",
+        "warm",
+        "shallow"
+      ],
+      "palette": [
+        "#16141c",
+        "#c9845a",
+        "#3a2a4a",
+        "#8fd0c4"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "bokeh drifts, the mic stays",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9"
+      ],
+      "howToBuild": "Best version: shoot your real set at f/1.8 and loop a 4s hold. Graphic version: large blurred circles, a capsule mic and stand on the left, a warm key, a hint of magenta and cyan at the edges. Do not steal a famous studio's look wholesale.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Shallow studio bokeh and a mic stand waiting on the left."
+    },
+    {
+      "id": "documentary-route-map",
+      "name": "Documentary Route",
+      "category": "broadcast",
+      "categoryLabel": "Broadcast & explainers",
+      "bestSuitedFor": "explainers with geography, 16:9, the map sits opposite the host",
+      "mood": [
+        "serious",
+        "travel",
+        "factual",
+        "ink"
+      ],
+      "palette": [
+        "#10202b",
+        "#1e4d5c",
+        "#e7d7b1",
+        "#e07a5f"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "a dashed route draws and a pin pulses",
+        "easing": "linear dash, sine pulse",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9"
+      ],
+      "howToBuild": "AE: a fictional coastline you draw (do not trace a copyrighted atlas), a dashed stroke with offset, a pulsing pin. Labels should be yours. Premiere: the map essentials templates are the same idea.",
+      "presenter": {
+        "position16x9": "left",
+        "style": "rim"
+      },
+      "summary": "A dark fictional coast, a traveling dashed route, a pulsing pin."
+    },
+    {
+      "id": "candlestick-chart",
+      "name": "Candlestick Market",
+      "category": "broadcast",
+      "categoryLabel": "Broadcast & explainers",
+      "bestSuitedFor": "markets explainers, 16:9, under a host and above a crawl",
+      "mood": [
+        "analytical",
+        "alert",
+        "green-red",
+        "nocturnal"
+      ],
+      "palette": [
+        "#071018",
+        "#2ecc71",
+        "#eb5c5c",
+        "#f5b942"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "candles scroll one pattern width per loop",
+        "easing": "linear",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9"
+      ],
+      "howToBuild": "AE: candle shapes from a repeated data cycle so the scroll wraps, a gold moving-average line, a thin ticker. For real data, drive it from a sheet; this plate is a generic up-and-down rhythm, not a real index. Stock: \"stock chart animation dark\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Scrolling green and red candles, a gold average, a quiet grid."
+    },
+    {
+      "id": "data-network",
+      "name": "Data Network",
+      "category": "broadcast",
+      "categoryLabel": "Broadcast & explainers",
+      "bestSuitedFor": "AI, fintech, and systems explainers, both frames",
+      "mood": [
+        "connected",
+        "cool",
+        "technical",
+        "alive"
+      ],
+      "palette": [
+        "#061018",
+        "#7ef0e4",
+        "#f5b942",
+        "#9fb4c6"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "nodes orbit, links appear by distance",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a null per node on a circular position loop, links drawn when distance is short (or a pre-baked line set). Particular can do it. Cavalry is faster. Stock: \"plexus network teal dark\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Orbiting nodes and faint links, a few of them gold."
+    },
+    {
+      "id": "tech-ai-lattice",
+      "name": "AI Lattice",
+      "category": "broadcast",
+      "categoryLabel": "Broadcast & explainers",
+      "bestSuitedFor": "AI explainers and product launches, both frames",
+      "mood": [
+        "precise",
+        "cold",
+        "future",
+        "quiet"
+      ],
+      "palette": [
+        "#070b14",
+        "#17324a",
+        "#7ee0ff",
+        "#d6f4ff"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "a scan line travels top to bottom once",
+        "easing": "linear",
+        "loop": "seamless 4s, line is offscreen at the join"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a fine dot grid, a horizontal scan bar with a glow that starts above the frame and ends below it, a few nodes pulsing. Avoid fake HUD gibberish text. Stock: \"tech grid scan line blue\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A cold dot lattice with one scan line passing through."
+    },
+    {
+      "id": "news-ticker",
+      "name": "News Ticker",
+      "category": "broadcast",
+      "categoryLabel": "Broadcast & explainers",
+      "bestSuitedFor": "commentary and desk pieces, 16:9, lower third",
+      "mood": [
+        "urgent",
+        "public",
+        "red",
+        "current"
+      ],
+      "palette": [
+        "#0e1724",
+        "#c8102e",
+        "#f4f6f8",
+        "#f2c14e"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "the crawl moves one copy per loop, the live dot blinks",
+        "easing": "linear crawl, sine blink",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9"
+      ],
+      "howToBuild": "Premiere or AE: a red bug, a crawling line whose move equals its own width over 4s, a blinking dot. Write your own headlines. Do not imitate a specific network's bug or theme music graphics.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A desk-blue field, a red live dot, and a scrolling news crawl."
+    },
+    {
+      "id": "motivational-cloud-break",
+      "name": "Cloud Break",
+      "category": "broadcast",
+      "categoryLabel": "Broadcast & explainers",
+      "bestSuitedFor": "motivational shorts, 9:16, the \"lift\" after the struggle",
+      "mood": [
+        "epic",
+        "hopeful",
+        "bright",
+        "wide"
+      ],
+      "palette": [
+        "#16324f",
+        "#ffd9a0",
+        "#fff8ee",
+        "#f0b429"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "rays turn by symmetry, clouds open and close",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "9:16"
+      ],
+      "howToBuild": "AE: a sun, a symmetric ray wheel (rotate by one spoke per loop), two cloud masses whose separation is a sine so they return. Stock: \"sun rays clouds timelapse\" if you want it photographic. Grade toward gold, not nuclear white.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A gold break in the clouds with slow rays."
+    },
+    {
+      "id": "money-rain",
+      "name": "Money Rain",
+      "category": "broadcast",
+      "categoryLabel": "Broadcast & explainers",
+      "bestSuitedFor": "personal-finance shorts, 9:16, hooks about saving",
+      "mood": [
+        "abundant",
+        "playful",
+        "gold",
+        "light"
+      ],
+      "palette": [
+        "#07140f",
+        "#e6b34d",
+        "#14b8a6",
+        "#f4e2b0"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "glyphs and coins fall",
+        "easing": "linear fall, sine spin",
+        "loop": "seamless 4s, two laps"
+      },
+      "aspectRatios": [
+        "9:16"
+      ],
+      "howToBuild": "AE: text characters and a coin precomp, falling an integer number of screen-heights, a horizontal scale flip so coins turn. Keep density low so the face reads. CapCut: money stickers, sparse. Stock: \"gold coins falling dark\".",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A dark green field with a light fall of coins and currency marks."
+    },
+    {
+      "id": "kinetic-keywords",
+      "name": "Kinetic Keyword Wall",
+      "category": "broadcast",
+      "categoryLabel": "Broadcast & explainers",
+      "bestSuitedFor": "list videos and finance rules, 9:16, behind big captions",
+      "mood": [
+        "editorial",
+        "urgent",
+        "typographic",
+        "dense"
+      ],
+      "palette": [
+        "#071018",
+        "#8fd0c4",
+        "#f5b942",
+        "#d5e4ea"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "rows slide in alternating directions",
+        "easing": "linear",
+        "loop": "seamless 4s, one phrase-width"
+      },
+      "aspectRatios": [
+        "9:16"
+      ],
+      "howToBuild": "AE: one text line per row, duplicated, position looped by the line width, outline style except a single gold row. Words here are generic finance terms; swap them for the video's own vocabulary. Do not set a sentence the host is also saying.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "Diagonal rows of outlined finance words, one row filled gold."
+    },
+    {
+      "id": "split-screen-infographic",
+      "name": "Split-Screen Infographic",
+      "category": "broadcast",
+      "categoryLabel": "Broadcast & explainers",
+      "bestSuitedFor": "rule explainers, 16:9, host on the left, card on the right",
+      "mood": [
+        "clear",
+        "instructional",
+        "structured",
+        "calm"
+      ],
+      "palette": [
+        "#0c1c30",
+        "#14b8a6",
+        "#f5b942",
+        "#8fb4d4"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "bars breathe around their values",
+        "easing": "sine",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9"
+      ],
+      "howToBuild": "AE or Premiere titles: a rounded panel, three labeled bars (needs, wants, savings) whose widths oscillate slightly so the loop returns. Put the real numbers in the edit if they should not move. This plate mirrors the classic 50/30/20 layout.",
+      "presenter": {
+        "position16x9": "left",
+        "style": "rim"
+      },
+      "summary": "A right-hand card with three breathing budget bars. Host sits left."
+    },
+    {
+      "id": "paper-doodle",
+      "name": "Paper Doodle",
+      "category": "broadcast",
+      "categoryLabel": "Broadcast & explainers",
+      "bestSuitedFor": "friendly explainers and classroom energy, both frames",
+      "mood": [
+        "handmade",
+        "paper",
+        "warm",
+        "teaching"
+      ],
+      "palette": [
+        "#eee7d8",
+        "#243446",
+        "#c48a2a",
+        "#1e8c50"
+      ],
+      "motion": {
+        "speed": "medium",
+        "direction": "a pen highlight travels a chart that stays drawn",
+        "easing": "linear along the path",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "howToBuild": "AE: a paper texture, a hand-drawn chart (write-on is optional; here the chart is already drawn and a dot laps it so the loop is clean), a circled currency mark. Procreate plus a 4s screen record is the human version. Kalam or any marker font for labels you add later.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "ink"
+      },
+      "summary": "Warm graph paper and a doodled chart with a traveling pen dot."
+    },
+    {
+      "id": "virtual-studio-pushin",
+      "name": "Virtual Studio Push-In",
+      "category": "broadcast",
+      "categoryLabel": "Broadcast & explainers",
+      "bestSuitedFor": "remote shows that need a set, 16:9, host on the right",
+      "mood": [
+        "homey",
+        "produced",
+        "warm",
+        "set"
+      ],
+      "palette": [
+        "#2a3140",
+        "#141820",
+        "#ffd0a1",
+        "#3ecf8e"
+      ],
+      "motion": {
+        "speed": "slow",
+        "direction": "the camera pushes in and returns",
+        "easing": "cosine zoom",
+        "loop": "seamless 4s"
+      },
+      "aspectRatios": [
+        "16:9"
+      ],
+      "howToBuild": "AE: a simple room (window, skyline, shelf, plant, desk) inside a precomp, scale 100 to about 106 and back with a cosine so the cut matches. A real push on a slider, reversed and cross-dissolved, is smoother. This is a graphic set, not a photo of anyone's studio.",
+      "presenter": {
+        "position16x9": "right",
+        "style": "rim"
+      },
+      "summary": "A small graphic studio set with a slow push that returns."
+    }
+  ]
+}
